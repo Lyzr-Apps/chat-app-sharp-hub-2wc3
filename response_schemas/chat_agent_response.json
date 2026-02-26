@@ -1,0 +1,14 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "69a03a8a406469cfcf886f33",
+  "description": "Conversational AI agent that engages in casual, friendly real-time conversations. Maintains context across messages within a session using memory. Responds naturally and conversationally.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string"
+  },
+  "example_response": {
+    "response": "The chat message response from the agent"
+  }
+}
